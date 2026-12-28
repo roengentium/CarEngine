@@ -31,6 +31,14 @@ def SOIC8():
     for i in range(4): pads.append((str(i+1),-2.7,-1.905+1.27*i,1.55,0.6,"roundrect",None))
     for i in range(4): pads.append((str(5+i),2.7,1.905-1.27*i,1.55,0.6,"roundrect",None))
     return dict(name="SOIC8",descr="SOIC-8 3.9mm",smd=True,pads=pads,crt=(-3.7,-2.9,3.7,2.9),silk=[],pin1=(-3.4,-2.6))
+def TSSOP24():
+    pads=[(str(i+1),-2.9,-3.575+0.65*i,1.5,0.42,"roundrect",None) for i in range(12)]
+    pads+=[(str(13+i),2.9,3.575-0.65*i,1.5,0.42,"roundrect",None) for i in range(12)]
+    return dict(name="TSSOP24",descr="TI PW0024A TSSOP-24, 0.65mm pitch",smd=True,pads=pads,crt=(-3.9,-4.2,3.9,4.2),silk=[],pin1=(-3.7,-4.3))
+def TSSOP24():
+    pads=[(str(i+1),-2.9,-3.575+0.65*i,1.5,0.42,"roundrect",None) for i in range(12)]
+    pads+=[(str(13+i),2.9,3.575-0.65*i,1.5,0.42,"roundrect",None) for i in range(12)]
+    return dict(name="TSSOP24",descr="TI PW0024A TSSOP-24, 0.65mm pitch",smd=True,pads=pads,crt=(-3.9,-4.2,3.9,4.2),silk=[],pin1=(-3.7,-4.3))
 def SOIC16W(rot180=False):
     pads=[]
     for i in range(8): pads.append((str(i+1),-4.65,-4.445+1.27*i,2.0,0.6,"roundrect",None))

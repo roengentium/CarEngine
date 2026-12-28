@@ -27,3 +27,29 @@ Regenerate: copy your `CarEngine.kicad_pcb` next to the script (used as the KiCa
 - ESP32 footprint assumes a 38-pin DevKitC-style board with 25.4 mm row spacing; check yours.
 - NC_CMP2 (second comparator output) is intentionally unconnected: expect an ERC note.
 - Nothing here has been opened in KiCad, ERC'd, DRC'd or simulated. The `.kicad_pro` is minimal: if it misbehaves, delete it and let KiCad create one.
+
+## Rev D (2026-12-26): circuit fixes, both boards
+1. D6 (TVS) was drawn anode to VBUS. A unidirectional part fitted to that drawing would short the input. Now cathode to VBUS.
+2. U8 (LM393) ran from 3.3 V, so the ~1.81 V trip point was above its guaranteed input common-mode range. Now powered from VCTRL; outputs still pull up to 3.3 V.
+3. Sync-rectifier drivers stayed enabled during a fault or disable. New Q9 pulls U4 ENA/ENB low whenever DRV_DIS is high.
+4. RDIS1 10k -> 1k. Simulated DRV_DIS rise to 2 V after a trip: 9.3 us -> 0.95 us (simplified model, excludes comparator and driver delay).
+5. New COCP1 (1 nF) on OCP_N, to filter the short glitches ESP32 GPIO39 can show when the ADC powers up.
+
+Checked: KiCad 7 netlist export (of a back-dated copy of each schematic) matches PCB pad nets; generator courtyard check clean.
+Not done: ERC/DRC in KiCad 10, routing, power-stage simulation, hardware test.
+
+Still open: OCP is not latched in hardware (see FIRMWARE_SPEC.md); OCP senses output current only, so it does not catch primary shoot-through; RSH1 (3 W) dissipates ~2.6 W at 36 A and ~4 W at 45 A, so use a higher-rated shunt.
+
+## Rev E: added features, both boards
+- Output over-voltage trip (~15.4 V calculated) on the second half of U8, sharing the OCP_N fault line.
+- D7 green LED (3.3 V present), D8 red LED (hardware fault; lit only while the fault is present, not latched).
+- J4 fan output, 12 V, <= 0.5 A (Q10, D9 flyback), IO4.
+- J5 CAN port (U9 SN65HVD230), IO21 TX / IO22 RX; RTERM1 only if at the end of the bus. Use on your own bus, not wired straight into vehicle CAN. No bus ESD protection fitted.
+- firmware/supervisor.c: soft start, voltage loop, fault latch, fan, CAN frame. Host tests pass. PI gains untuned; no ESP32 hardware layer (MCPWM, ADC, TWAI) yet.
+- Placement: J4, J5 and the CAN/fan parts landed where space allowed. Move connectors to board edges and group parts before routing.
+
+## Rev F
+CT1 in series with T1 primary, rectified (D10-D13, RB1) into U10, sharing OCP_N (~18 A peak, calculated). L1, RSH1, CT1 part numbers; T1, LR1, CBLK1 values from MAGNETICS.md. Firmware: under-voltage needs 50 ms persistence; duty is shed on overshoot; gains revised.
+
+## Rev G
+UCC28950 replaces ESP32 PWM. See BUILD_STATUS.md. Sections above that describe ESP32 switching, CT1 in series with T1, U10 or D10-D13 are superseded.
