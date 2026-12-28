@@ -1,0 +1,136 @@
+** Drc report for /tmp/tb/UCC28950_testboard.kicad_pcb **
+** Created on 2026-12-28 23:20:55 **
+
+** Found 42 DRC violations **
+[lib_footprint_issues]: The current configuration does not include the library 'testboard'.
+    Local override; Severity: warning
+    @(47.0000 mm, 33.0000 mm): Footprint U11
+[lib_footprint_issues]: The current configuration does not include the library 'testboard'.
+    Local override; Severity: warning
+    @(35.0000 mm, 9.0000 mm): Footprint RLED
+[lib_footprint_issues]: The current configuration does not include the library 'testboard'.
+    Local override; Severity: warning
+    @(43.5000 mm, 9.0000 mm): Footprint D2
+[lib_footprint_issues]: The current configuration does not include the library 'testboard'.
+    Local override; Severity: warning
+    @(66.0000 mm, 60.0000 mm): Footprint RV2
+[lib_footprint_issues]: The current configuration does not include the library 'testboard'.
+    Local override; Severity: warning
+    @(28.0000 mm, 42.2000 mm): Footprint CF1
+[lib_footprint_issues]: The current configuration does not include the library 'testboard'.
+    Local override; Severity: warning
+    @(35.0000 mm, 23.0000 mm): Footprint RAB
+[lib_footprint_issues]: The current configuration does not include the library 'testboard'.
+    Local override; Severity: warning
+    @(18.0000 mm, 9.0000 mm): Footprint D1
+[lib_footprint_issues]: The current configuration does not include the library 'testboard'.
+    Local override; Severity: warning
+    @(28.0000 mm, 24.2000 mm): Footprint R1
+[lib_footprint_issues]: The current configuration does not include the library 'testboard'.
+    Local override; Severity: warning
+    @(35.0000 mm, 26.6000 mm): Footprint RCD
+[lib_footprint_issues]: The current configuration does not include the library 'testboard'.
+    Local override; Severity: warning
+    @(52.2000 mm, 39.3000 mm): Footprint CLF
+[lib_footprint_issues]: The current configuration does not include the library 'testboard'.
+    Local override; Severity: warning
+    @(75.0000 mm, 56.0000 mm): Footprint JP3
+[lib_footprint_issues]: The current configuration does not include the library 'testboard'.
+    Local override; Severity: warning
+    @(23.0000 mm, 58.0000 mm): Footprint JP2
+[lib_footprint_issues]: The current configuration does not include the library 'testboard'.
+    Local override; Severity: warning
+    @(68.0000 mm, 29.2000 mm): Footprint RPD3
+[lib_footprint_issues]: The current configuration does not include the library 'testboard'.
+    Local override; Severity: warning
+    @(43.0000 mm, 50.0000 mm): Footprint Q11
+[lib_footprint_issues]: The current configuration does not include the library 'testboard'.
+    Local override; Severity: warning
+    @(68.0000 mm, 32.8000 mm): Footprint RPD4
+[lib_footprint_issues]: The current configuration does not include the library 'testboard'.
+    Local override; Severity: warning
+    @(28.0000 mm, 38.6000 mm): Footprint CZ2
+[lib_footprint_issues]: The current configuration does not include the library 'testboard'.
+    Local override; Severity: warning
+    @(14.0000 mm, 60.0000 mm): Footprint RV1
+[lib_footprint_issues]: The current configuration does not include the library 'testboard'.
+    Local override; Severity: warning
+    @(28.0000 mm, 27.8000 mm): Footprint R3
+[lib_footprint_issues]: The current configuration does not include the library 'testboard'.
+    Local override; Severity: warning
+    @(28.0000 mm, 20.6000 mm): Footprint R2
+[lib_footprint_issues]: The current configuration does not include the library 'testboard'.
+    Local override; Severity: warning
+    @(49.0000 mm, 50.0000 mm): Footprint RDIS
+[lib_footprint_issues]: The current configuration does not include the library 'testboard'.
+    Local override; Severity: warning
+    @(35.0000 mm, 48.2000 mm): Footprint RDCM
+[lib_footprint_issues]: The current configuration does not include the library 'testboard'.
+    Local override; Severity: warning
+    @(41.8000 mm, 27.6000 mm): Footprint CREF
+[lib_footprint_issues]: The current configuration does not include the library 'testboard'.
+    Local override; Severity: warning
+    @(8.0000 mm, 12.0000 mm): Footprint J1
+[lib_footprint_issues]: The current configuration does not include the library 'testboard'.
+    Local override; Severity: warning
+    @(56.0000 mm, 23.0000 mm): Footprint CVDD1
+[lib_footprint_issues]: The current configuration does not include the library 'testboard'.
+    Local override; Severity: warning
+    @(55.0000 mm, 54.0000 mm): Footprint JP1
+[lib_footprint_issues]: The current configuration does not include the library 'testboard'.
+    Local override; Severity: warning
+    @(26.0000 mm, 9.0000 mm): Footprint RVDD
+[lib_footprint_issues]: The current configuration does not include the library 'testboard'.
+    Local override; Severity: warning
+    @(35.0000 mm, 30.2000 mm): Footprint REF
+[lib_footprint_issues]: The current configuration does not include the library 'testboard'.
+    Local override; Severity: warning
+    @(68.0000 mm, 40.0000 mm): Footprint RPD6
+[lib_footprint_issues]: The current configuration does not include the library 'testboard'.
+    Local override; Severity: warning
+    @(35.0000 mm, 37.4000 mm): Footprint RT1
+[lib_footprint_issues]: The current configuration does not include the library 'testboard'.
+    Local override; Severity: warning
+    @(35.0000 mm, 41.0000 mm): Footprint RSUM1
+[lib_footprint_issues]: The current configuration does not include the library 'testboard'.
+    Local override; Severity: warning
+    @(51.8000 mm, 27.1000 mm): Footprint CVDD2
+[lib_footprint_issues]: The current configuration does not include the library 'testboard'.
+    Local override; Severity: warning
+    @(28.0000 mm, 31.4000 mm): Footprint R4
+[lib_footprint_issues]: The current configuration does not include the library 'testboard'.
+    Local override; Severity: warning
+    @(80.0000 mm, 31.0000 mm): Footprint J3
+[lib_footprint_issues]: The current configuration does not include the library 'testboard'.
+    Local override; Severity: warning
+    @(68.0000 mm, 25.6000 mm): Footprint RPD2
+[lib_footprint_issues]: The current configuration does not include the library 'testboard'.
+    Local override; Severity: warning
+    @(10.0000 mm, 34.0000 mm): Footprint J4
+[lib_footprint_issues]: The current configuration does not include the library 'testboard'.
+    Local override; Severity: warning
+    @(28.0000 mm, 45.8000 mm): Footprint CSS
+[lib_footprint_issues]: The current configuration does not include the library 'testboard'.
+    Local override; Severity: warning
+    @(35.0000 mm, 33.8000 mm): Footprint RTMIN
+[lib_footprint_issues]: The current configuration does not include the library 'testboard'.
+    Local override; Severity: warning
+    @(68.0000 mm, 36.4000 mm): Footprint RPD5
+[lib_footprint_issues]: The current configuration does not include the library 'testboard'.
+    Local override; Severity: warning
+    @(57.0000 mm, 42.0000 mm): Footprint RLF1
+[lib_footprint_issues]: The current configuration does not include the library 'testboard'.
+    Local override; Severity: warning
+    @(68.0000 mm, 22.0000 mm): Footprint RPD1
+[lib_footprint_issues]: The current configuration does not include the library 'testboard'.
+    Local override; Severity: warning
+    @(35.0000 mm, 44.6000 mm): Footprint RDCMHI
+[lib_footprint_issues]: The current configuration does not include the library 'testboard'.
+    Local override; Severity: warning
+    @(28.0000 mm, 35.0000 mm): Footprint R5
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** End of Report **

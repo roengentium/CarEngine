@@ -1,0 +1,12 @@
+0000000000000000000000000000000000000000 49f2e96dc27c3850c7be119a19dd51c52ca6f7c5 Ivan Lin <hanlin520131@gmail.com> 1788751462 -0500	commit (initial): Fixed power input filtering and completed stable 12V and 3.3V power rails
+49f2e96dc27c3850c7be119a19dd51c52ca6f7c5 0000000000000000000000000000000000000000 Ivan Lin <hanlin520131@gmail.com> 1788751476 -0500	Branch: renamed refs/heads/master to refs/heads/main
+0000000000000000000000000000000000000000 49f2e96dc27c3850c7be119a19dd51c52ca6f7c5 Ivan Lin <hanlin520131@gmail.com> 1788751476 -0500	Branch: renamed refs/heads/master to refs/heads/main
+49f2e96dc27c3850c7be119a19dd51c52ca6f7c5 ce6c561b121c01341b8e0ac6003c0f721c81ba72 Ivan Lin <hanlin520131@gmail.com> 1788751482 -0500	pull origin main --allow-unrelated-histories: Merge made by the 'ort' strategy.
+ce6c561b121c01341b8e0ac6003c0f721c81ba72 3c5a947580c522973d86c23a812b5c77719fd18a Ivan Lin <hanlin520131@gmail.com> 1788829746 -0500	commit: Wired ESP32 power pins and EN boot circuit
+3c5a947580c522973d86c23a812b5c77719fd18a 0f7a637a06138000d76df9f7e196eef5e1ff50e4 Ivan Lin <hanlin520131@gmail.com> 1789092147 -0500	commit: Mapped 3-phase PWM signals and added master inverter fault line
+0f7a637a06138000d76df9f7e196eef5e1ff50e4 c48a54b5f69b3db0c33fbe6db53113f07fbd7fb3 Ivan Lin <hanlin520131@gmail.com> 1789183127 -0500	commit: Completed full schematic and PCB layout design
+c48a54b5f69b3db0c33fbe6db53113f07fbd7fb3 7aee9623db45a85417c099b43982e1cd5176e2bc Ivan Lin <hanlin520131@gmail.com> 1793417574 -0500	commit: v2
+7aee9623db45a85417c099b43982e1cd5176e2bc 8c61e9442ec03277b2e9e1cb2b8d71158ea4b7ca Ivan Lin <hanlin520131@gmail.com> 1793419287 -0500	commit: v3
+8c61e9442ec03277b2e9e1cb2b8d71158ea4b7ca c5ca1867bf3258e5b5c3ae413f79537b80418e25 Ivan Lin <hanlin520131@gmail.com> 1795044940 -0500	commit: new
+c5ca1867bf3258e5b5c3ae413f79537b80418e25 de9f011cf6c4704dd88edc7991d248eb0c522f31 Ivan Lin <hanlin520131@gmail.com> 1795139738 -0500	commit: New 2 Thing
+de9f011cf6c4704dd88edc7991d248eb0c522f31 cd765e2a0d76ad4548d6f36d2d453999d4c4a83c Ivan Lin <hanlin520131@gmail.com> 1795231587 -0500	commit: next

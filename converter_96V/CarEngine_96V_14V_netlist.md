@@ -1,4 +1,4 @@
-# Netlist: 96 V to 14 V isolated DC-DC
+# Netlist: 96 V to 14 V isolated DC-DC (bench/prototype profile)
 
 | Net | Pins |
 |---|---|
